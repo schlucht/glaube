@@ -82,6 +82,7 @@
 % Versnummer Bibelserver
 \newcommand{\linkbib}[2]{%
   \begingroup
+  % \edef\url{https://www.bibleserver.com/SLT/\bibleverse{#1}(#2)}%
   \edef\url{https://www.bibleserver.com/SLT/#1#2}%
   \uline{\href{\url}{\biblezit{#1}{#2}}}%
   \endgroup
@@ -95,14 +96,26 @@
     \medskip }
 %% Zwei Spalten Links Bibel Rechts Auslegung
 \newenvironment{auslegung}[1]
-    {%
-        \setlength{\columnsep}{1cm}
-        \chaptertitle{#1}%
-        \begin{paracol}{2}%
-    }
-    {%
-        \end{paracol}%
-    }
-
+{%
+    \setlength{\columnsep}{1cm}
+    \chaptertitle{#1}%
+    \begin{paracol}{2}%
+}
+{%
+    \end{paracol}%
+}
+    
+\newenvironment{textquo}[1]{%
+  \begin{tcolorbox}[      
+      colback=white,
+      colframe=black!75!white,
+      width=\textwidth,   
+      boxrule=-1pt,leftrule=1pt,
+      sharp corners
+    ]
+    \subsection{#1}    
+    }{%
+  \end{tcolorbox}
+}
 
 
