@@ -105,15 +105,14 @@
     \end{paracol}%
 }
     
-\newenvironment{textquo}[1]{%
+\newenvironment{textquo}{%
   \begin{tcolorbox}[      
       colback=white,
       colframe=black!75!white,
       width=\textwidth,   
-      boxrule=-1pt,leftrule=1pt,
+      boxrule=-1pt,leftrule=1pt, toprule=1pt,
       sharp corners
-    ]
-    \subsection{#1}    
+    ]    
     }{%
   \end{tcolorbox}
 }
