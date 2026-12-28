@@ -54,3 +54,6 @@
 {"rule":"DE_AGREEMENT","sentence":"^\\QDarum gibt Petrus in Vers 9 eine Erklärung dazu ab Der Herr zögert nicht die Verheissung hinaus, wie etliche es für ein Hinauszögern halten, sondern er ist langmütig gegen uns, weil er nicht will, dass jemand verloren gehe, sondern dass jedermann Raum zur Busse bekomme.\\E$"}
 {"rule":"GERMAN_WRONG_WORD_IN_CONTEXT_LEIB_LAIB","sentence":"^\\QUnd er nahm das Brot, dankte, brach es, gab es ihnen und sprach: Das ist mein Leib, der für euch gegeben wird; das tut zu meinem Gedächtnis!\\E$"}
 {"rule":"DE_AGREEMENT","sentence":"^\\QNach Pfingsten, als sie den Heilige Geist empfangen haben, bekamen sie die Kraft, die ihnen half ihren Dienst zur Verbreitung des Evangeliums zu schaffen.\\E$"}
+{"rule":"UPPERCASE_SENTENCE_START","sentence":"^\\Qin der Heiligung des Geistes Nachdem wir von Gott auserwählt werden, werden wir weiter vom Heiligen Geist geleitet.\\E$"}
+{"rule":"SUBJUNKTION_KOMMA_2","sentence":"^\\QWenn wir unseren ungläubigen Freunden und Familienmitglieder Auserwählt vom Sohn.\\E$"}
+{"rule":"RAN_RUM_RAUF_REIN_RAUS_RUNTER_NEU","sentence":"^\\QWenn wir diesen Schritt machen, dann werden wir mit seinem Blut, dass er am Kreuz für uns vergossen hat, besprengt und wir werden reingewaschen, von unseren Sünden.\\E$"}
