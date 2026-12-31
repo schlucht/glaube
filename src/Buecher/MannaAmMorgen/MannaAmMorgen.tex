@@ -1,0 +1,42 @@
+\documentclass[fontsize=12pt]{mybibbook}
+ \renewcommand{\DFA}{14mm}
+ \renewcommand{\DZA}{1.0}
+
+\setheaderlogo{mnr-green.png}
+
+% Absatzformatierung
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.6em}
+\renewcommand{\arraystretch}{0.8}
+
+\usepackage{lettrine}
+\usepackage{needspace}
+\usepackage{etoolbox}
+% Seitenumbruch nach jeder Section Page
+% \pretocmd{\section}{\clearpage}{}{}
+
+\setlength{\DefaultFindent}{2pt}
+\setlength{\DefaultNindent}{2pt}
+
+\let\originallettrine\lettrine
+
+% Abstand von der Füsszeile für den Startbuchstabe
+\renewcommand{\lettrine}[2][]{%
+    \Needspace{4\baselineskip}%
+    \originallettrine[#1]{#2}%
+}
+
+\renewcommand{\LettrineTextFont}{\normalfont}
+
+\title{Manna am Morgen}
+\author{Lothar Schmid}
+%\date
+
+\begin{document}
+\mytitlepage
+\tableofcontents
+
+\input{Januar}
+\input{Februar}
+
+\end{document}
