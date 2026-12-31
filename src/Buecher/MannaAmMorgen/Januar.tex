@@ -1,40 +1,4 @@
-\documentclass[fontsize=12pt]{mybibbook}
- \renewcommand{\DFA}{14mm}
- \renewcommand{\DZA}{1.0}
 
-\setheaderlogo{mnr-green.png}
-
-% Absatzformatierung
-\setlength{\parindent}{0pt}
-\setlength{\parskip}{0.6em}
-\renewcommand{\arraystretch}{0.8}
-
-\usepackage{lettrine}
-\usepackage{needspace}
-\usepackage{etoolbox}
-% Seitenumbruch nach jeder Section Page
-% \pretocmd{\section}{\clearpage}{}{}
-
-\setlength{\DefaultFindent}{2pt}
-\setlength{\DefaultNindent}{2pt}
-
-\let\originallettrine\lettrine
-
-% Abstand von der Füsszeile für den Startbuchstabe
-\renewcommand{\lettrine}[2][]{%
-    \Needspace{4\baselineskip}%
-    \originallettrine[#1]{#2}%
-}
-
-\renewcommand{\LettrineTextFont}{\normalfont}
-
-\title{Manna am Morgen}
-\author{Lothar Schmid}
-%\date
-
-\begin{document}
-\mytitlepage
-\tableofcontents
 
 \chapter {Januar}
 \section{.} %1
@@ -562,5 +526,3 @@ Wenn der Herr und Sein Wort den Oberbefehl in unserem Leben und unserem Dienst �
 Wenn wir in keiner Weise nach Ehre für uns selber trachten, wenn alles Vertrauen auf Fleisch uns genommen ist, dann sind wir in einer Verfassung, in der der Meister Seinen Ruf deutlich an uns ergehen lassen kann. Er wird uns dann das schöne Wort nun an zurufen. \enquote{Fürchte dich nicht; von nun an sollst du Menschen fangen.} Er wartet auf uns am Ufer des Sees Genezareth. Möchte dieses Wort doch in unser Leben und in unsere Erfahrung eindringen! 
 
 \linkbib{Jes}{41:8-14};\linkbib{Apg}{26:12-20};\linkbib{Rom}{15:15-19}
-
-\end{document}

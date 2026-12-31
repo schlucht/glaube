@@ -1,41 +1,3 @@
-\documentclass[fontsize=12pt]{mybibbook}
- \renewcommand{\DFA}{14mm}
- \renewcommand{\DZA}{1.0}
-
-\setheaderlogo{mnr-green.png}
-
-% Absatzformatierung
-\setlength{\parindent}{0pt}
-\setlength{\parskip}{0.6em}
-\renewcommand{\arraystretch}{0.8}
-
-\usepackage{lettrine}
-\usepackage{needspace}
-\usepackage{etoolbox}
-% Seitenumbruch nach jeder Section Page
-% \pretocmd{\section}{\clearpage}{}{}
-
-\setlength{\DefaultFindent}{2pt}
-\setlength{\DefaultNindent}{2pt}
-
-\let\originallettrine\lettrine
-
-% Abstand von der Füsszeile für den Startbuchstabe
-\renewcommand{\lettrine}[2][]{%
-    \Needspace{4\baselineskip}%
-    \originallettrine[#1]{#2}%
-}
-
-\renewcommand{\LettrineTextFont}{\normalfont}
-
-\title{Manna am Morgen}
-\author{Lothar Schmid}
-%\date
-
-\begin{document}
-\mytitlepage
-\tableofcontents
-
 \chapter{Februar}
 \section{.} %1
 \begin{bibelbox}{SCHL}{Ps}{106:24-25}
@@ -483,4 +445,3 @@ Der Herr Jesus Christus ist nicht nur Fürst des Lebens und der Überwinder des 
 Jesus Christus möchte sich uns offenbaren als Herr über den Tod, als die Auferstehung und das Leben, als allerhöchster, allmächtiger Gott, als Vater der Ewigkeiten. Aber so offenbart Er sich nur dem Glauben, so wirkt Er nur als Antwort auf Glauben. Die Erlebnisse, die diesen Glauben formen, auch wenn es eine Krankheit ist wie bei Lazarus, sind \enquote{nicht zum Tode}. Sie werden zugelassen, um einen unbeschreiblichen Segen zu bringen: die Verherrlichung des Sohnes Gottes durch den Glauben Seiner Kinder.
 \par
 \linkbib{Ps}{130:5-8}; \linkbib{Spr}{10:28}; \linkbib{Jak}{1:2-4}; \linkbib{Jak}{1:12}; \linkbib{IPet}{1:3-9}
-\end{document}
