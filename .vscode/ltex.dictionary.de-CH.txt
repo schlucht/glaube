@@ -79,3 +79,5 @@ FEG
 Aquila
 Abram
 Besprengung
+Temaniter
+Balak

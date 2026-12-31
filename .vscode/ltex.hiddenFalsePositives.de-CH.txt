@@ -57,3 +57,4 @@
 {"rule":"UPPERCASE_SENTENCE_START","sentence":"^\\Qin der Heiligung des Geistes Nachdem wir von Gott auserwählt werden, werden wir weiter vom Heiligen Geist geleitet.\\E$"}
 {"rule":"SUBJUNKTION_KOMMA_2","sentence":"^\\QWenn wir unseren ungläubigen Freunden und Familienmitglieder Auserwählt vom Sohn.\\E$"}
 {"rule":"RAN_RUM_RAUF_REIN_RAUS_RUNTER_NEU","sentence":"^\\QWenn wir diesen Schritt machen, dann werden wir mit seinem Blut, dass er am Kreuz für uns vergossen hat, besprengt und wir werden reingewaschen, von unseren Sünden.\\E$"}
+{"rule":"KOMMA_ZWISCHEN_HAUPT_UND_NEBENSATZ_2","sentence":"^\\Q3Und wenn ich hingehe und euch eine Stätte bereite, so komme ich wieder und werde euch zu mir nehmen, damit auch ihr seid, wo ich bin.\\E$"}
